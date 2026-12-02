@@ -1,0 +1,19 @@
+{
+  "inputs": [
+    {
+      "type": "promptString",
+      "id": "moth-key",
+      "description": "Moth API key",
+      "password": true
+    }
+  ],
+  "servers": {
+    "moth": {
+      "type": "http",
+      "url": "https://api.runmoth.ai/mcp",
+      "headers": {
+        "Authorization": "Bearer ${input:moth-key}"
+      }
+    }
+  }
+}

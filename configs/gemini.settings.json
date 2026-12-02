@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "moth": {
+      "httpUrl": "https://api.runmoth.ai/mcp",
+      "headers": {
+        "Authorization": "Bearer $MOTH_API_KEY"
+      }
+    }
+  }
+}

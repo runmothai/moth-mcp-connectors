@@ -1,0 +1,7 @@
+{
+  "context_servers": {
+    "moth": {
+      "url": "https://api.runmoth.ai/mcp"
+    }
+  }
+}
